@@ -1,0 +1,6 @@
+{
+  "name": "TAKELOG",
+  "description": "Your creative production memory. Organize video projects, shots, prompts, characters, takes, and production costs in a local-first creative workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
